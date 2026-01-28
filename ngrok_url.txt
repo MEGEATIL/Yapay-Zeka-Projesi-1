@@ -1,0 +1,2 @@
+Kamera Server URL: https://1588e693a029.ngrok-free.app
+Kamera Feed: https://1588e693a029.ngrok-free.app/kamera
